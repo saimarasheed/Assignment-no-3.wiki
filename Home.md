@@ -21,3 +21,27 @@ Physical storage consumption
 an operation like join would depend upon the physical storage , it is therefore, common in relational database .
 Slow extraction of meaning from data
 if the data is naturally organized in a hierarchical manner and store as such, the hierarchical approach may give quick meaning for that data.
+NO SQL database 
+for the quarter of a century, the relational database(RDBMS) has been the dominant model for database management. but today, non-relational "cloud" or "No SQL"database are going.
+Advantages of no SQL database
+elastic scaling 
+the new breed of no SQL database are designed to expand transparently to take advantage of new nodes, and they are usually designed with low cost commodity hardware in mind.
+big data
+today, the volumes of big data that can be handled by No SQL system, such as outstrip what can be handled by biggest RDBMS.
+Goodbye DBAs 
+no SQL are generally designed from the ground up to requires less management automatic repair, data distribution and simpler data models.
+Economics
+no SQL database typically use cluster of cheap commodity servers to manage the exploding data and transaction volumns.
+Flexibility data models
+No SQL database typically allow new columns to be created without too much fuss.
+Challanges of no SQL database
+here are some challanges of No SQL database.
+Maturity
+Relational database system have been around for a long time. No SQL advocate will argue that their advancing age is a sign of their obsolescence.
+Support
+most no SQL system are open source project, and although there are usually one or more firms offering support for each no SQL database.
+Analytical and business intelligence
+a simple query requires significant programming expertise, and commonly used BL tools do not provide connectivity to no SQL.
+Administration
+no SQL today requires a lot of skill to install and a lot of effort to maintain.
+  
