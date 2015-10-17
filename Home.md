@@ -70,7 +70,7 @@ no SQL database typically use cluster of cheap commodity servers to manage the e
 
 No SQL database typically allow new columns to be created without too much fuss.
 
- ### Challanges of no SQL database
+### challanges of no SQL database
 
 here are some challanges of No SQL database.
 
@@ -89,7 +89,40 @@ a simple query requires significant programming expertise, and commonly used BL 
 * **Administration**
 
 no SQL today requires a lot of skill to install and a lot of effort to maintain.
-SQL VS NO SQL database
+
+### SQL VS NO SQL database
+
+ 
+* **Data storage**
+
+**In SQL database**
+
+stored in a relational model with rows and columns.
+
+**In no SQL database**
+
+the term "no SQL" encompasses a host of database, each with different data storage models.
+
+* **Flexibility**
+
+**in SQL database**
+
+the columns must be decided and locked before data entry and each row must contain data for each column.
+
+**In no SQL database**
+
+information can be added on the fly, and each row does not have to contain data for each column.
+
+* **Scale ability**
+
+**In SQL database**
+
+scale ability is vertical in SQL database.
+
+**IN no SQL database**
+
+scaling is horizontal in no SQL database.
+
 
   
 ****
